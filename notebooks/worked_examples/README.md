@@ -1,18 +1,26 @@
-# Runnable worked examples
+# Worked examples: Foundations and Expeditions
 
-This directory is intentionally selective. Add an example only when running it
-communicates something awkward in the tutor guide: a chart, image, sound,
-evolving simulation, recursive visualisation, or multi-cell project state.
+This directory deliberately stops after the first two learning regions:
 
-Short textual solutions belong in
-[the tutor guide](../../teacher_notes/notebook_guide.md). Do not duplicate every
-master notebook here.
+- `master/` contains one aligned worked companion for each Foundations notebook;
+- `expeditions/` contains one aligned worked companion for each Expedition.
 
-Worked examples are representative implementations, not marking templates.
-Keep the related notebook number and filename. Each example should:
+World Tour, Project Studio and AI Universe do not have worked-example copies.
+By those stages the learner is expected to use specifications, tests, evidence,
+documentation and code-reading skills rather than look for a model notebook.
 
-1. state which challenge or difficulty it demonstrates;
-2. execute from a fresh kernel;
-3. preserve only compact, useful output;
-4. avoid presenting stylistic choices as uniquely correct; and
-5. be reviewed whenever the related master notebook changes.
+Each companion is a copy of the current clean source with a final **Worked
+pathway — one possible solution** section. It is a reference to predict, run,
+alter and question—not an answer key. Different variable names, decompositions,
+data and creative choices can be equally good.
+
+Before using one, save the clean source or your own work copy. When a source
+notebook changes, rebuild these companions with:
+
+```powershell
+uv run python scripts/build_worked_examples.py
+```
+
+The companions are fresh-kernel runnable and retain the source notebook's
+Colab-safe design. They are excluded from the clean-source course count and are
+there to provide a temporary handrail, not a route the learner must complete.

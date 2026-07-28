@@ -172,7 +172,7 @@ teach_python/
 │   ├── project_studio/ # 6 sessions growing one multi-file project
 │   ├── ai_universe/  # 30 offline-first AI mechanism and engineering labs
 │   ├── my_work/      # learner copies and experiments
-│   └── worked_examples/ # selected runnable tutor references
+│   └── worked_examples/ # aligned Foundations and Expeditions references
 ├── assets/
 │   ├── data/
 │   └── images/
